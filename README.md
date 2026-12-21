@@ -96,7 +96,3 @@ pip install numpy pandas matplotlib seaborn scipy scikit-learn jupyter
 
 **Course:** Machine Learning  
 **Academic Year:** 2026/2027
-
----
-
-*This project was developed as part of the Machine Learning course at NOVA IMS.*
